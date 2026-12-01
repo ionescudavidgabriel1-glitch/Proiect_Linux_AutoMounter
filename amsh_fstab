@@ -1,0 +1,3 @@
+# <device>        <mountpoint>      <fstype>  <options>  <dump> <pass> <timeout_sec>
+/tmp/amsh_d1.img  /mnt/amsh_disk1   ext4      loop       0      0      300
+/tmp/amsh_d2.img  /mnt/amsh_disk2   ext4      loop       0      0      60
